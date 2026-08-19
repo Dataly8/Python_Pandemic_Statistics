@@ -200,4 +200,4 @@ python Python_Pandemic_Statistics.py
 
 ### Autora
 
-Marta — Máster en Business Intelligence y Análisis de Datos (IEBS)
+Marta — Máster en Business Intelligence y Análisis de Datos 🎓 IEBS Business School
